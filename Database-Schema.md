@@ -1,1 +1,1 @@
-![trello_clone_schema](https://user-images.githubusercontent.com/95553923/177403959-7329d3d9-aade-4055-8361-02103d35c96c.png)
+![trello_clone_schema](https://user-images.githubusercontent.com/95553923/177429189-3524b38e-4449-414c-8b05-895f51bb56af.png)
