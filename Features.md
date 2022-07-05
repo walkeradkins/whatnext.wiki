@@ -9,13 +9,13 @@
 ##  Workspaces
 - Logged in users can create new workspaces.
 - Logged in users can edit and delete their own workspaces.
-- Workspace admins can add new members to their workspace.
+- Workspace owners can add new members to their workspace.
 ## Lists
-- Workspace admins can create lists of similar cards within their workspaces.
-- Workspace admins can edit and delete their own lists.
+- Workspace owners can create lists of similar cards within their workspaces.
+- Workspace owners can edit and delete their own lists.
 - All workspace members can view the workspace's lists, cards and card-details
 ## Cards
-- Workspace admins can create multiple cards per list.
+- Workspace owners can create multiple cards per list.
 - All workspace members can view cards and card-details.
 - All workspace members can assign created cards to different lists.
 ## Bonus Features
